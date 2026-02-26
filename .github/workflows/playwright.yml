@@ -21,5 +21,8 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
+      - name: Install Playwright Browsers
+        run: npx playwright install --with-deps
+
       - name: Run Playwright Script 24f2008708@ds.study.iitm.ac.in
         run: node sumTables.js
